@@ -2352,91 +2352,17 @@
     {
         "id": "tf_Bài14_1",
         "lesson": "Bài 14",
-        "level": "Hiểu",
-        "question": ". Ngôn ngữ SQL và các thành phần của SQL. Hãy xác định Đúng (Đ) hoặc Sai (S) cho mỗi nhận định sau:",
-        "code": "",
-        "statements": [
-            {
-                "text": "SQL là ngôn ngữ truy vấn có cấu trúc, được dùng để tạo lập, cập nhật và truy xuất dữ liệu trong cơ sở dữ liệu.",
-                "correct": true
-            },
-            {
-                "text": "SQL chỉ được dùng để truy xuất dữ liệu, không dùng để tạo hoặc thay đổi cấu trúc bảng.",
-                "correct": false
-            },
-            {
-                "text": "SQL gồm ba thành phần chính là DDL, DML và DCL.",
-                "correct": true
-            },
-            {
-                "text": "SQL chỉ hoạt động độc lập, không được các hệ quản trị cơ sở dữ liệu hỗ trợ.",
-                "correct": false
-            }
-        ]
-    },
-    {
-        "id": "tf_Bài14_2",
-        "lesson": "Bài 14",
-        "level": "Hiểu",
-        "question": ". Khởi tạo cơ sở dữ liệu và bảng dữ liệu bằng SQL\nHãy xác định Đúng (Đ) hoặc Sai (S) cho mỗi nhận định sau:",
-        "code": "",
-        "statements": [
-            {
-                "text": "Câu lệnh CREATE DATABASE được dùng để tạo mới một cơ sở dữ liệu.",
-                "correct": true
-            },
-            {
-                "text": "Theo quy tắc đặt tên chuẩn trong SQL, tên cơ sở dữ liệu và tên bảng được viết tùy ý có dấu cách và ký tự đặc biệt.",
-                "correct": false
-            },
-            {
-                "text": "Lệnh ALTER TABLE cho phép thay đổi cấu trúc bảng, bao gồm thêm khóa chính hoặc khóa ngoài.",
-                "correct": true
-            },
-            {
-                "text": "Việc tạo bảng dữ liệu chỉ có thể thực hiện trước khi tạo cơ sở dữ liệu.",
-                "correct": false
-            }
-        ]
-    },
-    {
-        "id": "tf_Bài14_3",
-        "lesson": "Bài 14",
-        "level": "Hiểu",
-        "question": ". Cập nhật, truy xuất dữ liệu và kiểm soát quyền truy cập\nHãy xác định Đúng (Đ) hoặc Sai (S) cho mỗi nhận định sau:",
-        "code": "",
-        "statements": [
-            {
-                "text": "Để lấy tất cả các dòng dữ liệu từ một bảng, có thể sử dụng câu lệnh SELECT * FROM <tên_bảng>.",
-                "correct": true
-            },
-            {
-                "text": "Lệnh INSERT INTO được sử dụng để cập nhật (sửa) dữ liệu đã có trong bảng.",
-                "correct": false
-            },
-            {
-                "text": "Lệnh DELETE FROM <tên_bảng> WHERE <điều_kiện> cho phép xóa các bản ghi thỏa mãn điều kiện.",
-                "correct": true
-            },
-            {
-                "text": "Các câu lệnh GRANT và REVOKE thuộc nhóm DCL, dùng để kiểm soát quyền truy cập dữ liệu.",
-                "correct": true
-            }
-        ]
-    },
-    {
-        "id": "tf_Bài15_1",
-        "lesson": "Bài 15",
         "level": "Vận dụng",
-        "question": ": Cho CSDL âm nhạc (music) gồm các bảng sau:\n- nhacsi (Aid, TenNS)\n- bannhac (Mid, Aid, TenBN)\nTrong đó bảng nhacsi và bảng bannhac đã có dữ liệu. Khi thực hiện các câu truy vấn SQL sau, hãy chọn Đúng hoặc Sai cho mỗi nhận định:",
+        "question": "Cho CSDL âm nhạc (music) gồm các bảng sau:\n- nhacsi (Aid, TenNS)\n- bannhac (Mid, Aid, TenBN)\nTrong đó bảng nhacsi và bảng bannhac đã có dữ liệu. Khi thực hiện các câu truy vấn SQL sau, hãy chọn Đúng hoặc Sai cho mỗi nhận định:",
         "code": "",
+        "tableHtml": "",
         "statements": [
             {
                 "text": "Câu lệnh INSERT INTO nhacsi VALUES (5, 'Phú Quang'); sẽ thêm một bản ghi mới vào bảng nhacsi.",
                 "correct": true
             },
             {
-                "text": "Câu lệnh DELETE FROM bannhac WHERE Mid = '0005';  dùng để xóa tất cả các bản nhạc trong bảng bannhac.",
+                "text": "Câu lệnh DELETE FROM bannhac WHERE Mid = '0005'; dùng để xóa tất cả các bản nhạc trong bảng bannhac.",
                 "correct": false
             },
             {
@@ -2450,11 +2376,12 @@
         ]
     },
     {
-        "id": "tf_Bài15_2",
-        "lesson": "Bài 15",
+        "id": "tf_Bài14_2",
+        "lesson": "Bài 14",
         "level": "Hiểu",
-        "question": ": Cho cơ sở dữ liệu music gồm ba bảng sau được quản lý bằng ngôn ngữ truy vấn SQL:\nnhacsi(Aid, TenNS): lưu thông tin nhạc sĩ (Aid kiểu INT, khóa chính; TenNS kiểu VARCHAR(64)).\nbannhac(Mid, Aid, TenBN): lưu thông tin bản nhạc (Mid kiểu CHAR(4), khóa chính; Aid kiểu INT, khóa ngoài tham chiếu nhacsi(Aid); TenBN kiểu VARCHAR(128)).\ncasi(Sid, TenCS): lưu thông tin ca sĩ (Sid kiểu CHAR(2), khóa chính; TenCS kiểu VARCHAR(64)).\nDữ liệu minh họa trong bảng bannhac và bảng nhacsi:\nTrong quá trình khởi tạo, cập nhật, truy xuất dữ liệu và kiểm soát quyền truy cập trên cơ sở dữ liệu music, hãy xác định mỗi phát biểu sau là Đúng hay Sai:",
+        "question": "Cho cơ sở dữ liệu music gồm ba bảng sau được quản lý bằng ngôn ngữ truy vấn SQL:\nnhacsi(Aid, TenNS): lưu thông tin nhạc sĩ (Aid kiểu INT, khóa chính; TenNS kiểu VARCHAR(64)).\nbannhac(Mid, Aid, TenBN): lưu thông tin bản nhạc (Mid kiểu CHAR(4), khóa chính; Aid kiểu INT, khóa ngoài tham chiếu nhacsi(Aid); TenBN kiểu VARCHAR(128)).\ncasi(Sid, TenCS): lưu thông tin ca sĩ (Sid kiểu CHAR(2), khóa chính; TenCS kiểu VARCHAR(64)).\nDữ liệu minh họa trong bảng bannhac và bảng nhacsi:\nTrong quá trình khởi tạo, cập nhật, truy xuất dữ liệu và kiểm soát quyền truy cập trên cơ sở dữ liệu music, hãy xác định mỗi phát biểu sau là Đúng hay Sai:",
         "code": "",
+        "tableHtml": "<div class=\"overflow-x-auto mt-3 mb-2\"><table class=\"w-full text-xs sm:text-sm border-collapse border border-slate-300 bg-white\"><thead><tr class=\"bg-slate-100 text-slate-800\"><th class=\"border border-slate-300 px-3 py-2 text-center\">Mid</th><th class=\"border border-slate-300 px-3 py-2 text-center\">Aid</th><th class=\"border border-slate-300 px-3 py-2 text-left\">TenBN (bảng bannhac)</th><th class=\"border border-slate-300 px-3 py-2 text-center\">Aid</th><th class=\"border border-slate-300 px-3 py-2 text-left\">TenNS (bảng nhacsi)</th></tr></thead><tbody><tr><td class=\"border border-slate-300 px-3 py-1.5 text-center font-mono\">0001</td><td class=\"border border-slate-300 px-3 py-1.5 text-center\">1</td><td class=\"border border-slate-300 px-3 py-1.5\">Du kích sông Thao</td><td class=\"border border-slate-300 px-3 py-1.5 text-center\">1</td><td class=\"border border-slate-300 px-3 py-1.5\">Đỗ Nhuận</td></tr><tr class=\"bg-slate-50\"><td class=\"border border-slate-300 px-3 py-1.5 text-center font-mono\">0002</td><td class=\"border border-slate-300 px-3 py-1.5 text-center\">2</td><td class=\"border border-slate-300 px-3 py-1.5\">Trường ca sông Lô</td><td class=\"border border-slate-300 px-3 py-1.5 text-center\">2</td><td class=\"border border-slate-300 px-3 py-1.5\">Văn Cao</td></tr><tr><td class=\"border border-slate-300 px-3 py-1.5 text-center font-mono\">0005</td><td class=\"border border-slate-300 px-3 py-1.5 text-center\">1</td><td class=\"border border-slate-300 px-3 py-1.5\">Việt Nam quê hương tôi</td><td class=\"border border-slate-300 px-3 py-1.5\"></td><td class=\"border border-slate-300 px-3 py-1.5\"></td></tr><tr class=\"bg-slate-50\"><td class=\"border border-slate-300 px-3 py-1.5 text-center font-mono\">0006</td><td class=\"border border-slate-300 px-3 py-1.5 text-center\">2</td><td class=\"border border-slate-300 px-3 py-1.5\">Tiến về Hà Nội</td><td class=\"border border-slate-300 px-3 py-1.5\"></td><td class=\"border border-slate-300 px-3 py-1.5\"></td></tr></tbody></table></div>",
         "statements": [
             {
                 "text": "Trong ngôn ngữ SQL, nhóm lệnh DDL (ngôn ngữ định nghĩa dữ liệu) là thành phần dùng để định nghĩa dữ liệu, bao gồm các câu truy vấn khởi tạo như CREATE DATABASE, CREATE TABLE và thay đổi định nghĩa bảng ALTER TABLE.",
@@ -2475,11 +2402,12 @@
         ]
     },
     {
-        "id": "tf_Bài15_3",
-        "lesson": "Bài 15",
+        "id": "tf_Bài14_3",
+        "lesson": "Bài 14",
         "level": "Vận dụng",
-        "question": ": Thư viện một trường THPT quản lí thông tin sách bằng bảng SACH gồm các trường: MaSach (mã sách, kiểu VARCHAR(10), khóa chính), TenSach (tên sách, kiểu VARCHAR(100)), TheLoai (thể loại, kiểu VARCHAR(30)), SoLuong (số lượng, kiểu INT).\nDữ liệu hiện có trong bảng SACH:\nMột học sinh viết hai câu lệnh SQL sau để truy vấn và cập nhật dữ liệu (viết theo chuẩn SQL):\nCâu lệnh (1):\nSELECT TenSach, SoLuong\nFROM SACH\nWHERE TheLoai = 'Tham khảo' AND SoLuong >= 10;\nCâu lệnh (2):\nUPDATE SACH\nSET SoLuong = 25\nWHERE MaSach = 'S01';\nTrong mỗi ý a), b), c), d) sau đây, chọn Đúng hoặc Sai:",
+        "question": "Thư viện một trường THPT quản lí thông tin sách bằng bảng SACH gồm các trường: MaSach (mã sách, kiểu VARCHAR(10), khóa chính), TenSach (tên sách, kiểu VARCHAR(100)), TheLoai (thể loại, kiểu VARCHAR(30)), SoLuong (số lượng, kiểu INT).\nDữ liệu hiện có trong bảng SACH:\nMột học sinh viết hai câu lệnh SQL sau để truy vấn và cập nhật dữ liệu (viết theo chuẩn SQL):\nCâu lệnh (1):\nSELECT TenSach, SoLuong\nFROM SACH\nWHERE TheLoai = 'Tham khảo' AND SoLuong >= 10;\nCâu lệnh (2):\nUPDATE SACH\nSET SoLuong = 25\nWHERE MaSach = 'S01';\nTrong mỗi ý a), b), c), d) sau đây, chọn Đúng hoặc Sai:",
         "code": "",
+        "tableHtml": "<div class=\"overflow-x-auto mt-3 mb-2\"><table class=\"w-full text-xs sm:text-sm border-collapse border border-slate-300 bg-white\"><thead><tr class=\"bg-slate-100 text-slate-800\"><th class=\"border border-slate-300 px-3 py-2 text-center\">MaSach (PK)</th><th class=\"border border-slate-300 px-3 py-2 text-left\">TenSach</th><th class=\"border border-slate-300 px-3 py-2 text-left\">TheLoai</th><th class=\"border border-slate-300 px-3 py-2 text-center\">SoLuong</th></tr></thead><tbody><tr><td class=\"border border-slate-300 px-3 py-1.5 text-center font-mono\">S01</td><td class=\"border border-slate-300 px-3 py-1.5\">Tin học 11</td><td class=\"border border-slate-300 px-3 py-1.5\">Sách giáo khoa</td><td class=\"border border-slate-300 px-3 py-1.5 text-center\">20</td></tr><tr class=\"bg-slate-50\"><td class=\"border border-slate-300 px-3 py-1.5 text-center font-mono\">S02</td><td class=\"border border-slate-300 px-3 py-1.5\">Lập trình Python</td><td class=\"border border-slate-300 px-3 py-1.5\">Tham khảo</td><td class=\"border border-slate-300 px-3 py-1.5 text-center\">12</td></tr><tr><td class=\"border border-slate-300 px-3 py-1.5 text-center font-mono\">S03</td><td class=\"border border-slate-300 px-3 py-1.5\">Toán 11</td><td class=\"border border-slate-300 px-3 py-1.5\">Sách giáo khoa</td><td class=\"border border-slate-300 px-3 py-1.5 text-center\">15</td></tr><tr class=\"bg-slate-50\"><td class=\"border border-slate-300 px-3 py-1.5 text-center font-mono\">S04</td><td class=\"border border-slate-300 px-3 py-1.5\">Thiết kế Web</td><td class=\"border border-slate-300 px-3 py-1.5\">Tham khảo</td><td class=\"border border-slate-300 px-3 py-1.5 text-center\">8</td></tr></tbody></table></div>",
         "statements": [
             {
                 "text": "Khi thực thi câu lệnh (1), kết quả trả về chỉ có đúng 1 dòng dữ liệu gồm tên sách Lập trình Python và số lượng 12.",
@@ -2507,7 +2435,7 @@
         const STORAGE_KEYS = {
             CONFIG: 'tin11_exam_config_v3',
             MCQ_BANK: 'tin11_mcq_bank_v9',
-            TF_BANK: 'tin11_tf_bank_v9',
+            TF_BANK: 'tin11_tf_bank_v10',
             ESSAY_BANK: 'tin11_essay_bank_v3',
             STUDENT_ACCOUNTS: 'tin11_student_accounts_v1',
             SUBMISSIONS: 'tin11_submissions_v1',
@@ -3118,6 +3046,7 @@
                         <div class="flex-1">
                             <div class="font-semibold text-slate-900 text-sm sm:text-base">${formatQuestionWithCode(q.question)}</div>
                             ${q.code ? `<textarea readonly rows="${Math.max(2, q.code.split('\n').length)}" class="code-auto-textarea code-block w-full mt-3 text-xs sm:text-sm resize-none overflow-hidden focus:outline-none select-text" style="white-space:pre-wrap;word-break:break-word;tab-size:2;">${escapeHTML(q.code)}</textarea>` : ''}
+                            ${q.tableHtml || ''}
                         </div>
                     </div>
                     <div class="grid grid-cols-1 gap-2 mt-3 sm:pl-11">
@@ -3152,6 +3081,7 @@
                         <div class="flex-1">
                             <div class="font-semibold text-slate-900 text-sm sm:text-base">${formatQuestionWithCode(q.question)}</div>
                             ${q.code ? `<textarea readonly rows="${Math.max(2, q.code.split('\n').length)}" class="code-auto-textarea code-block w-full mt-3 text-xs sm:text-sm resize-none overflow-hidden focus:outline-none select-text" style="white-space:pre-wrap;word-break:break-word;tab-size:2;">${escapeHTML(q.code)}</textarea>` : ''}
+                            ${q.tableHtml || ''}
                         </div>
                     </div>
                     <div class="space-y-2.5 sm:pl-11">
@@ -3359,6 +3289,7 @@
                 const ans = currentExam.answersPart2[i] || {};
                 html += `<div class="p-3.5 rounded-2xl border border-indigo-200 bg-indigo-50/30 text-xs space-y-2">
                     <p class="font-bold text-slate-900 whitespace-pre-wrap">Câu ${currentExam.part1.length + 1 + i}: ${escapeHTML(q.question)}</p>
+                    ${q.tableHtml || ''}
                     <div class="space-y-1.5">`;
                 q.statements.forEach((st, si) => {
                     const userVal = ans[si];
